@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Archived project.** CityScope no longer maintains this repository or provides security updates. The code and documentation are here for reference. Review the dependencies before running the code.
+>
+> [Explore other CityScope projects](https://github.com/CityScope)
+
 # CSL_Lima
 
 Repository used by University del Pacifico in Lima for the design, development and deployment of CityScope Project related project. See [wiki](https://github.com/CityScope/CSL_Lima/wiki) for detailed information.
